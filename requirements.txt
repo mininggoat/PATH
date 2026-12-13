@@ -1,0 +1,11 @@
+# Install a matching torch and torchvision build first (see README).
+torch>=2.13.0,<2.15
+torchvision>=0.28.0,<0.30
+
+# The bundled Time-MoE implementation uses the Transformers 4.40.1 API.
+transformers==4.40.1
+numpy==2.2.6
+pandas==2.3.3
+pypots==1.5
+timm==0.9.16
+filelock>=3.29.0,<4
